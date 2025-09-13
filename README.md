@@ -108,6 +108,7 @@ Auth:
   <img width="892" height="396" alt="image" src="https://github.com/user-attachments/assets/29c4adce-6e12-4209-9938-8635f1c9c2e1" />
 
 - POST /api/auth/login {email,password}
+  
   <img width="565" height="340" alt="image" src="https://github.com/user-attachments/assets/9920b59f-185e-43d0-baeb-cd58ccbfd70e" />
 
 - GET  /api/auth/me (Bearer token)
