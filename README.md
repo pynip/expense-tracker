@@ -89,10 +89,10 @@ Frontend `client/.env`:
 
 ## Basic Usage Flow
 1. Register a user (`POST /api/auth/register`).
-2. Receive token; stored by frontend in localStorage.
-3. Auth header `Authorization: Bearer <token>` on subsequent calls.
-4. Create expenses; list with optional date / pagination query params.
-5. View aggregated reports & export CSV/Excel.
+3. Receive token; stored by frontend in localStorage.
+4. Auth header `Authorization: Bearer <token>` on subsequent calls.
+5. Create expenses; list with optional date / pagination query params.
+6. View aggregated reports & export CSV/Excel.
 
 ## Troubleshooting
 - 401 errors: missing/expired Bearer token.
@@ -105,7 +105,11 @@ Users are initialized with a default set of categories (e.g. Food, Transport, Ho
 ## API Endpoints
 Auth:
 - POST /api/auth/register {name,email,password}
+  <img width="892" height="396" alt="image" src="https://github.com/user-attachments/assets/29c4adce-6e12-4209-9938-8635f1c9c2e1" />
+
 - POST /api/auth/login {email,password}
+  <img width="565" height="340" alt="image" src="https://github.com/user-attachments/assets/9920b59f-185e-43d0-baeb-cd58ccbfd70e" />
+
 - GET  /api/auth/me (Bearer token)
 
 Expenses:
@@ -114,6 +118,7 @@ Expenses:
 - GET    /api/expenses/:id
 - PUT    /api/expenses/:id
 - DELETE /api/expenses/:id
+  <img width="815" height="735" alt="image" src="https://github.com/user-attachments/assets/dda074ab-deb6-4f06-8f2a-890c634a27d4" />
 
 Reports:
 - GET /api/reports/monthly?year=2025  -> { year, months: [ { month, total, byCategory } ] }
